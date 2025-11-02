@@ -1,0 +1,96 @@
+================================================================================
+  QUICK START - Fix Connection Error and Run the App
+================================================================================
+
+PROBLEM: You're seeing "ERR_CONNECTION_REFUSED" because Python isn't installed.
+
+SOLUTION: Install Python, then run the app.
+
+STEP 1: INSTALL PYTHON
+--------------------------------------------------------------------------------
+1. I've opened the Python download page in your browser
+   (If it didn't open, go to: https://www.python.org/downloads/)
+
+2. Click "Download Python" (latest version)
+
+3. Run the installer
+
+4. ⚠️ VERY IMPORTANT: Check the box "Add Python to PATH"
+   (This is usually at the bottom of the installer window)
+
+5. Click "Install Now"
+
+6. Wait for installation to complete
+
+7. Close the installer when done
+
+
+STEP 2: RESTART YOUR TERMINAL
+--------------------------------------------------------------------------------
+- Close all PowerShell/Command Prompt windows
+- Open a NEW PowerShell or Command Prompt window
+- (This is needed so Windows recognizes Python)
+
+
+STEP 3: RUN THE APP
+--------------------------------------------------------------------------------
+Option A - Easiest (Double-click):
+  → Double-click "RUN_NOW.bat" in this folder
+
+Option B - PowerShell:
+  1. Open PowerShell in this folder
+  2. Run: .\setup_and_run.ps1
+
+Option C - Manual:
+  1. cd "C:\Users\lokhe\Downloads\hack1-main\hack1-main"
+  2. python -m pip install -r requirements.txt
+  3. python app.py
+
+
+STEP 4: ACCESS THE APP
+--------------------------------------------------------------------------------
+Once you see "Running on http://0.0.0.0:5001":
+  → Open your browser to: http://localhost:5001
+
+
+WHAT HAPPENS WHEN YOU RUN:
+--------------------------------------------------------------------------------
+1. Script checks for Python ✓
+2. Installs Flask, TensorFlow, etc. (takes 10-15 min first time)
+3. Starts the web server
+4. Server runs at http://localhost:5001
+
+
+TROUBLESHOOTING:
+--------------------------------------------------------------------------------
+
+If Python still not found after installing:
+  → Make sure you checked "Add Python to PATH"
+  → Restart your terminal/computer
+  → Try: python --version (should show version number)
+
+If installation is slow:
+  → Normal! TensorFlow is large (~500MB)
+  → First install takes 10-15 minutes
+  → Be patient, let it finish
+
+If you see "Model not found":
+  → App will still work, but predictions won't function
+  → To train model: python train_model.py (takes hours)
+
+If port 5001 is busy:
+  → Close other programs
+  → Or edit app.py line 122, change port=5001 to port=5002
+
+
+FILES TO USE:
+--------------------------------------------------------------------------------
+- RUN_NOW.bat          → Double-click to run everything (easiest!)
+- setup_and_run.ps1    → Automated setup script
+- QUICK_FIX.ps1        → Opens Python download + guides setup
+
+
+================================================================================
+  That's it! After Python is installed, just double-click RUN_NOW.bat
+================================================================================
+
